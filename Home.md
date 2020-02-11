@@ -1,10 +1,16 @@
-Welcome to the ppshu-api wiki!
+## 商铺信息管理
+1. 根据会员信息获取商铺列表
 
-# 分类设置
+2. 根据商铺busi_id 修改商铺信息
+
+
+## 分类设置
 
 1. 根据parent ID 获取分类信息
 
-**GET** /weapp/nav/find/where?father_id=0
+`[Get] /weapp/nav/find/where?father_id=0`   
+
+response   
 
 ```json
 {
